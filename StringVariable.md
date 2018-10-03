@@ -1,7 +1,7 @@
 Implements:  [ScriptableObject](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) > [SavableVariable](SavableVariable) > [SharedVariable](SharedVariable), [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html)
 # Description
 Scriptable Object for storing a string
-* type param: &lt;string&gt; generic cast as float
+* type param: &lt;string&gt; generic cast as string
 # [SharedVariable](SharedVariable) Properties
 ## _string_ InitialValue
 The default value for the variable
