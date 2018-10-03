@@ -1,7 +1,7 @@
 Implements:  [ScriptableObject](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) > [SavableVariable](SavableVariable) > [SharedVariable](SharedVariable), [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html)
 # Description
 Scriptable Object for storing a Vector3Int
-* type param: &lt;Vector3Int&gt; generic cast as float
+* type param: &lt;Vector3Int&gt; generic cast as Vector3Int
 # [SharedVariable](SharedVariable) Properties
 ## _Vector3Int_ InitialValue
 The default value for the variable
