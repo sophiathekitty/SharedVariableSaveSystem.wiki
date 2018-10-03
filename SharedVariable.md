@@ -1,4 +1,4 @@
-Implements: [SavableVariable](SavableVariable), [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html)
+Implements:  [ScriptableObject](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) > [SavableVariable](SavableVariable), [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html)
 # Description
 Base abstract generic class for Scriptable Object variables. Extend this class to create new Savable Shared Variables.
 # Properties
