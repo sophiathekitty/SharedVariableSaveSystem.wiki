@@ -1,7 +1,7 @@
 # Description
 Base abstract class for savable variables. Used with Save Object to save and load data.
 # Properties
-### bool loaded
+### bool Loaded
 Set to true if data has been loaded
 # Methods
 ## void OnClearSave()
