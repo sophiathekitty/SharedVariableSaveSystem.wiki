@@ -31,7 +31,7 @@ Set to true if data has been loaded
 ## _void_ FitToRange
 Ensures that the float value is within the min and max of the range.
 # [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html) Methods
-## void OnAfterDeserialize
+## _void_ OnAfterDeserialize
 Applies the default value to the run time value after deserialization.
 * This should happen after changing the default values in the inspector. It will also apply the default value when the game starts.
 * Required for ISerializationCallbackReceiver
