@@ -1,6 +1,9 @@
 # Description
 Base abstract class for savable variables. Used with Save Object to save and load data.
-# Member Functions
+# Properties
+### bool loaded
+Set to true if data has been loaded
+# Methods
 ## void OnClearSave()
 Clear the saved data
 ## string OnSaveData()
