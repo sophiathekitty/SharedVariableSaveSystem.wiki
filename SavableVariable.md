@@ -2,14 +2,14 @@ Implements: [ScriptableObject](https://docs.unity3d.com/ScriptReference/Scriptab
 # Description
 Base abstract class for savable variables. Used with Save Object to save and load data.
 # Properties
-### bool Loaded
+## _bool_ Loaded
 Set to true if data has been loaded
 # Methods
-## void OnClearSave()
+## _void_ OnClearSave()
 Clear the saved data
-## string OnSaveData()
+## _string_ OnSaveData()
 Converts runtime data to a string to be saved
 * Returns: String of runtime data
-## void OnLoadData(string data)
+## _void_ OnLoadData(string data)
 Parses string of data into runtime data
 * Param: data - Data to be loaded 
