@@ -27,7 +27,7 @@ Set to true if data has been loaded
 
 ***
 
-# Methods
+# [RangeVariable](RangeVariable) Methods
 ## _void_ FitToRange
 Ensures that the float value is within the min and max of the range.
 # [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html) Methods
