@@ -1,7 +1,7 @@
 Implements:  [ScriptableObject](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) > [SavableVariable](SavableVariable) > [SharedVariable](SharedVariable), [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html)
 # Description
 Base abstract generic class for a range variable. Adds range limit utils
-* type param: Type of value for the range variable
+* type param: &lt;T&gt; Type of value for the range variable
 # Properties
 ## float MinValue
 Lowest possible value
