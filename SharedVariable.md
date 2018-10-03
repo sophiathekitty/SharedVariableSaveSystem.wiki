@@ -1,13 +1,14 @@
 Implements:  [ScriptableObject](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) > [SavableVariable](SavableVariable), [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html)
 # Description
 Base abstract generic class for Scriptable Object variables. Extend this class to create new Savable Shared Variables.
+* type param: &lt;T&gt; Type of value for the variable
 # Properties
 ## T InitialValue
 The default value for the variable
 ## T RuntimeValue {get; set;}
 Run time value for the variable
 # [SavableVariable](SavableVariable) Properties
-### bool Loaded
+## bool Loaded
 Set to true if data has been loaded
 # [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html) Methods
 ## void OnAfterDeserialize
