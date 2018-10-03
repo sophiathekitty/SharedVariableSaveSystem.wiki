@@ -10,6 +10,9 @@ Run time value for the variable
 # [SavableVariable](SavableVariable) Properties
 ## _bool_ Loaded
 Set to true if data has been loaded
+
+***
+
 # [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html) Methods
 ## _void_ OnAfterDeserialize
 Applies the default value to the run time value after deserialization.
