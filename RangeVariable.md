@@ -3,47 +3,47 @@ Implements:  [ScriptableObject](https://docs.unity3d.com/ScriptReference/Scripta
 Base abstract generic class for a range variable. Adds range limit utils
 * type param: &lt;T&gt; Type of value for the range variable
 # Properties
-## float MinValue
+## _float_ MinValue
 Lowest possible value
-## float MaxValue
+## _float_ MaxValue
 Largest possible value
-## bool Descending
+## _bool_ Descending
 Inverts the percentage value of the range. MaxValue becomes 0% of the range
-## float FloatValue
+## _float_ FloatValue
 Value used to calculate percentage of range.
 * Used to access RuntimeValue for percent calculations
-## float Percent
+## _float_ Percent
 Where the Runtime value is between the min and max values of the range.
 * MinValue is 0% (0.0f) and Max Value is 100% (1.0f)
 * If Descending is true MinValue is 100% and MaxValue is 0%
 # [SharedVariable](SharedVariable) Properties
-## T InitialValue
+## _T_ InitialValue
 The default value for the variable
-## T RuntimeValue {get; set;}
+## _T_ RuntimeValue {get; set;}
 Run time value for the variable
 # [SavableVariable](SavableVariable) Properties
-## bool Loaded
+## _bool_ Loaded
 Set to true if data has been loaded
 
 ***
 
 # Methods
-## void FitToRange
+## _void_ FitToRange
 Ensures that the float value is within the min and max of the range.
 # [ISerializationCallbackReceiver](https://docs.unity3d.com/ScriptReference/ISerializationCallbackReceiver.html) Methods
 ## void OnAfterDeserialize
 Applies the default value to the run time value after deserialization.
 * This should happen after changing the default values in the inspector. It will also apply the default value when the game starts.
 * Required for ISerializationCallbackReceiver
-## void OnBeforeSerialize()
+## _void_ OnBeforeSerialize()
 Does nothing
 * Required for ISerializationCallbackReceiver
 # [SavableVariable](SavableVariable) Methods
-## void OnClearSave()
+## _void_ OnClearSave()
 Clear the saved data
-## string OnSaveData()
+## _string_ OnSaveData()
 Converts runtime data to a string to be saved
 * Returns: String of runtime data
-## void OnLoadData(string data)
+## _void_ OnLoadData(string data)
 Parses string of data into runtime data
 * Param: data - Data to be loaded 
