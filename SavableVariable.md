@@ -4,6 +4,9 @@ Base abstract class for savable variables. Used with Save Object to save and loa
 # Properties
 ## _bool_ Loaded
 Set to true if data has been loaded
+
+***
+
 # Methods
 ## _void_ OnClearSave()
 Clear the saved data
