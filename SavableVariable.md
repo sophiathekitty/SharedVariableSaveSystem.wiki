@@ -1,3 +1,4 @@
+Implements: [ScriptableObject](https://docs.unity3d.com/ScriptReference/ScriptableObject.html) 
 # Description
 Base abstract class for savable variables. Used with Save Object to save and load data.
 # Properties
