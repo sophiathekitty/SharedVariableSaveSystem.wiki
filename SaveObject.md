@@ -2,15 +2,11 @@ Implements: [ScriptableObject](https://docs.unity3d.com/ScriptReference/Scriptab
 # Description
 Holds a set of references to Savable Variables.
 # Properties
-## _string_ saveFileName
-The filename to be used for the save file
-## _string_ saveFilePath
-The path to the save file
-## _string_ savePath
-Combines the save path and filename
-## _bool_ hasSave
+## _bool_ HasSave
 Whether or not a save file exists
-## _List&lt;[SavableVariable](SavableVariable)&gt;_ data
+## _List&lt;[SaveMethod](SaveMethod)&gt;_ SaveLocations
+List of save methods/locations to use
+## _List&lt;[SavableVariable](SavableVariable)&gt;_ Data
 List of the savable variables to save
 
 ***
