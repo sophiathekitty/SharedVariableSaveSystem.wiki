@@ -1,6 +1,7 @@
 ### Save Objects
 * [SaveObject](SaveObject)
 ### Abstract Classes
+* [SaveMethod](SaveMethod)
 * [SavableVariable](SavableVariable)
 * [SharedVariable](SharedVariable)
 * [RangeVariable](RangeVariable)
