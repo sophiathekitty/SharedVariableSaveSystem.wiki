@@ -11,3 +11,7 @@ Based on this tutorial: https://unity3d.com/how-to/architect-with-Scriptable-Obj
 * Add *Variables* to [SaveObject](SaveObject)'s Data list. (click "Find" to find all variables and save methods under /[SaveObjectName]/ folder.)
 * Write classes use *Variables* to store and share data.
 
+![](https://sophiathekitty.github.io/SharedVariableSaveSystem/save%20object%20inspector.png)
+![](https://sophiathekitty.github.io/SharedVariableSaveSystem/save%20object%20folder%20name.png)
+![](https://sophiathekitty.github.io/SharedVariableSaveSystem/save%20variable%20icons.png)
+
